@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "Javascript projects",
+			"path": ".."
+		},
+		{
+			"name": "images",
+			"path": "../../Users/Shreya Singh/OneDrive/Documents/weather-app-img/images"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Javascript projects"
+	}
+}
